@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SAJDA – Product</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="hoodie.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+      <a href="index.html" class="logo">
+       <img src="blacklogo.png" alt="logo">     
+      </a>
+      
+  </div>
+  <a href="cart.html" class="cart-link">🛒</a>
+</header>
+
+<main class="product">
+
+      <div class="product-gallery" id="gallery">
+  <!-- الصور تتحط بالـ JS -->
+      </div>
+
+  <div class="product-info">
+    <h1>hoodie</h1>
+    <p class="price">2,500 DA</p>
+
+    <div class="colors">
+      <span class="color active" data-img="black.png" data-color="Black" style="background:#000"></span>
+      <span class="color" data-img="white.png" data-color="white" style="background:#fff"></span>
+      <span class="color" data-img="grey.png" data-color="Grey" style="background:#9e9e9e"></span>
+    </div>
+
+    <div class="sizes">
+      <button  class="active">S</button>
+      <button>M</button>
+      <button>L</button>
+      <button>XL</button>
+    </div>
+
+    <button id="addToCart" class="reserve">ADD TO CART</button>
+  </div>
+
+</main>
+
+<script src="hoodie.js"></script>
+</body>
+</html>
